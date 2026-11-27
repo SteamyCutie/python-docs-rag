@@ -12,9 +12,14 @@ class GroundingTests(unittest.TestCase):
                     "text": "Read all the files and check the CRC. Return None on success.", "url": "docs"}
 
     def test_citations_are_copied_from_retrieved_evidence(self):
-        out = generate("How?", [self.hit], lambda *_: {"passage": 1})
+        out = generate("How?", [self.hit], lambda *_: {"passage": 1}, lambda *_: True)
         self.assertEqual(out["citations"][0]["chunk"], self.hit["id"])
         self.assertEqual(out["citations"][0]["text"], self.hit["text"])
+
+    def test_insufficient_passage_abstains(self):
+        result = generate("What is the CRC of my file?", [self.hit],
+                          lambda *_: {"passage": 1}, lambda *_: False)
+        self.assertEqual(result, {"answer": UNKNOWN, "citations": []})
 
     def test_invalid_model_references_abstain(self):
         for value in (0, 100, True, "1", None, [1]):
