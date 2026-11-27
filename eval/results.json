@@ -1,0 +1,3263 @@
+{
+  "retrieval": {
+    "fixed/bm25": {
+      "rows": [
+        {
+          "id": "q01",
+          "ranked_ids": [
+            "pathlib.Path.is_mount#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.mkdir#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q02",
+          "ranked_ids": [
+            "zipfile.ZipFile.writestr#0",
+            "pathlib.Path.read_text#0",
+            "pathlib.Path.write_text#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q03",
+          "ranked_ids": [
+            "shutil.copy2#0",
+            "shutil.copystat#0",
+            "zipfile.ZipFile.open#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.infolist#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q04",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "shutil.unpack_archive#0",
+            "shutil.unpack_archive#1"
+          ],
+          "gold": [
+            "zipfile.is_zipfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q05",
+          "ranked_ids": [
+            "zipfile.ZipFile.setpassword#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q06",
+          "ranked_ids": [
+            "tarfile.TarFile.getmember#0",
+            "zipfile.ZipFile.open#1",
+            "shutil.unpack_archive#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getmember#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q07",
+          "ranked_ids": [
+            "tarfile.TarFile.next#0",
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.next#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q08",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.extractall#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getnames#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q09",
+          "ranked_ids": [
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.is_tarfile#0",
+            "shutil.make_archive#2"
+          ],
+          "gold": [
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q10",
+          "ranked_ids": [
+            "tarfile.TarFile.extractall#1",
+            "tarfile.TarFile.list#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.list#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q11",
+          "ranked_ids": [
+            "shutil.disk_usage#0",
+            "shutil.make_archive#2",
+            "shutil.chown#0"
+          ],
+          "gold": [
+            "shutil.disk_usage#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q12",
+          "ranked_ids": [
+            "shutil.move#2",
+            "shutil.move#0",
+            "shutil.copytree#0"
+          ],
+          "gold": [
+            "shutil.move#1"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q13",
+          "ranked_ids": [
+            "shutil.ignore_patterns#0",
+            "shutil.copytree#5",
+            "shutil.copytree#0"
+          ],
+          "gold": [
+            "shutil.ignore_patterns#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q14",
+          "ranked_ids": [
+            "shutil.make_archive#1",
+            "shutil.unpack_archive#0",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "shutil.unpack_archive#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q15",
+          "ranked_ids": [
+            "pathlib.Path.read_bytes#0",
+            "pathlib.Path.write_bytes#0",
+            "shutil.copyfileobj#0"
+          ],
+          "gold": [
+            "shutil.copyfileobj#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q16",
+          "ranked_ids": [
+            "pathlib.Path.samefile#0",
+            "tempfile.NamedTemporaryFile#1",
+            "pathlib.Path.is_mount#0"
+          ],
+          "gold": [
+            "pathlib.Path.samefile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q17",
+          "ranked_ids": [
+            "shutil.copymode#0",
+            "pathlib.Path.resolve#0",
+            "shutil.copystat#1"
+          ],
+          "gold": [
+            "pathlib.Path.absolute#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q18",
+          "ranked_ids": [
+            "pathlib.Path.rmdir#0",
+            "pathlib.Path.unlink#0",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "pathlib.Path.rmdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q19",
+          "ranked_ids": [
+            "pathlib.Path.iterdir#0",
+            "shutil.copymode#0",
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "gold": [
+            "pathlib.Path.iterdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q20",
+          "ranked_ids": [
+            "pathlib.Path.readlink#0",
+            "pathlib.PurePath.relative_to#0",
+            "pathlib.Path.mkdir#0"
+          ],
+          "gold": [
+            "pathlib.Path.expanduser#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q21",
+          "ranked_ids": [
+            "pathlib.PurePath.with_suffix#0",
+            "tempfile.NamedTemporaryFile#2",
+            "tempfile.mkstemp#0"
+          ],
+          "gold": [
+            "pathlib.PurePath.with_suffix#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q22",
+          "ranked_ids": [
+            "tempfile.mkstemp#0",
+            "shutil.copymode#0",
+            "tempfile.mkdtemp#0"
+          ],
+          "gold": [
+            "tempfile.mkstemp#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q23",
+          "ranked_ids": [
+            "tempfile.SpooledTemporaryFile#0",
+            "shutil.disk_usage#0",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "tempfile.SpooledTemporaryFile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q24",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "shutil.copytree#0",
+            "shutil.copytree#1"
+          ],
+          "gold": [
+            "pathlib.Path.resolve#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        }
+      ],
+      "recall": 0.7916666666666666,
+      "rr": 0.7222222222222222,
+      "precision": 0.2638888888888889
+    },
+    "fixed/vector": {
+      "rows": [
+        {
+          "id": "q01",
+          "ranked_ids": [
+            "zipfile.ZipFile.testzip#0",
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.getinfo#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q02",
+          "ranked_ids": [
+            "zipfile.ZipFile.writestr#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.write#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q03",
+          "ranked_ids": [
+            "zipfile.ZipFile.infolist#0",
+            "zipfile.ZipFile.namelist#0",
+            "zipfile.ZipFile.getinfo#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.infolist#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q04",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.getinfo#0",
+            "zipfile.ZipFile.open#0"
+          ],
+          "gold": [
+            "zipfile.is_zipfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q05",
+          "ranked_ids": [
+            "zipfile.ZipFile.setpassword#0",
+            "zipfile.ZipFile.extractall#0",
+            "zipfile.ZipFile.open#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q06",
+          "ranked_ids": [
+            "tarfile.TarFile.getmember#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getmember#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q07",
+          "ranked_ids": [
+            "tarfile.TarFile.next#0",
+            "tarfile.TarFile.add#1",
+            "tarfile.TarFile.getmember#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.next#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q08",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.extractall#1"
+          ],
+          "gold": [
+            "tarfile.TarFile.getnames#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q09",
+          "ranked_ids": [
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.TarFile.extractall#1",
+            "tarfile.is_tarfile#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q10",
+          "ranked_ids": [
+            "tarfile.TarFile.list#0",
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.list#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q11",
+          "ranked_ids": [
+            "shutil.disk_usage#0",
+            "shutil.get_terminal_size#2",
+            "shutil.get_terminal_size#1"
+          ],
+          "gold": [
+            "shutil.disk_usage#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q12",
+          "ranked_ids": [
+            "shutil.move#0",
+            "shutil.move#1",
+            "shutil.move#3"
+          ],
+          "gold": [
+            "shutil.move#1"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q13",
+          "ranked_ids": [
+            "shutil.ignore_patterns#0",
+            "shutil.copytree#3",
+            "shutil.copytree#5"
+          ],
+          "gold": [
+            "shutil.ignore_patterns#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q14",
+          "ranked_ids": [
+            "shutil.unpack_archive#0",
+            "shutil.unpack_archive#1",
+            "shutil.get_unpack_formats#0"
+          ],
+          "gold": [
+            "shutil.unpack_archive#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q15",
+          "ranked_ids": [
+            "shutil.copyfileobj#0",
+            "shutil.copytree#4",
+            "pathlib.Path.write_bytes#0"
+          ],
+          "gold": [
+            "shutil.copyfileobj#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q16",
+          "ranked_ids": [
+            "pathlib.Path.samefile#0",
+            "pathlib.PurePath.match#0",
+            "pathlib.Path.absolute#0"
+          ],
+          "gold": [
+            "pathlib.Path.samefile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q17",
+          "ranked_ids": [
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.is_symlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.absolute#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q18",
+          "ranked_ids": [
+            "pathlib.Path.rmdir#0",
+            "shutil.rmtree#0",
+            "pathlib.Path.unlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.rmdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q19",
+          "ranked_ids": [
+            "pathlib.Path.iterdir#0",
+            "pathlib.Path.rename#0",
+            "pathlib.Path.absolute#0"
+          ],
+          "gold": [
+            "pathlib.Path.iterdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q20",
+          "ranked_ids": [
+            "pathlib.Path.expanduser#0",
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.rename#0"
+          ],
+          "gold": [
+            "pathlib.Path.expanduser#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q21",
+          "ranked_ids": [
+            "pathlib.PurePath.with_suffix#0",
+            "pathlib.PurePath.match#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.PurePath.with_suffix#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q22",
+          "ranked_ids": [
+            "tempfile.mkdtemp#0",
+            "tempfile.mkstemp#2",
+            "tempfile.mkstemp#1"
+          ],
+          "gold": [
+            "tempfile.mkstemp#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q23",
+          "ranked_ids": [
+            "tempfile.SpooledTemporaryFile#0",
+            "tempfile.NamedTemporaryFile#3",
+            "tempfile.NamedTemporaryFile#2"
+          ],
+          "gold": [
+            "tempfile.SpooledTemporaryFile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q24",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.readlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.resolve#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        }
+      ],
+      "recall": 0.9583333333333334,
+      "rr": 0.9375,
+      "precision": 0.3194444444444444
+    },
+    "fixed/hybrid": {
+      "rows": [
+        {
+          "id": "q01",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q02",
+          "ranked_ids": [
+            "zipfile.ZipFile.writestr#0",
+            "zipfile.ZipFile.open#1",
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q03",
+          "ranked_ids": [
+            "zipfile.ZipFile.open#0",
+            "shutil.get_archive_formats#0",
+            "zipfile.is_zipfile#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.infolist#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q04",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.open#0",
+            "shutil.unpack_archive#0"
+          ],
+          "gold": [
+            "zipfile.is_zipfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q05",
+          "ranked_ids": [
+            "zipfile.ZipFile.setpassword#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q06",
+          "ranked_ids": [
+            "tarfile.TarFile.getmember#0",
+            "tarfile.is_tarfile#0",
+            "shutil.make_archive#2"
+          ],
+          "gold": [
+            "tarfile.TarFile.getmember#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q07",
+          "ranked_ids": [
+            "tarfile.TarFile.next#0",
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.next#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q08",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.extractall#1"
+          ],
+          "gold": [
+            "tarfile.TarFile.getnames#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q09",
+          "ranked_ids": [
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.is_tarfile#0",
+            "tarfile.TarFile.next#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q10",
+          "ranked_ids": [
+            "tarfile.TarFile.list#0",
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.extractall#1"
+          ],
+          "gold": [
+            "tarfile.TarFile.list#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q11",
+          "ranked_ids": [
+            "shutil.disk_usage#0",
+            "shutil.make_archive#2",
+            "shutil.make_archive#1"
+          ],
+          "gold": [
+            "shutil.disk_usage#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q12",
+          "ranked_ids": [
+            "shutil.move#0",
+            "shutil.move#2",
+            "shutil.move#3"
+          ],
+          "gold": [
+            "shutil.move#1"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q13",
+          "ranked_ids": [
+            "shutil.ignore_patterns#0",
+            "shutil.copytree#5",
+            "shutil.copytree#0"
+          ],
+          "gold": [
+            "shutil.ignore_patterns#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q14",
+          "ranked_ids": [
+            "shutil.unpack_archive#0",
+            "shutil.make_archive#1",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "shutil.unpack_archive#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q15",
+          "ranked_ids": [
+            "shutil.copyfileobj#0",
+            "pathlib.Path.write_bytes#0",
+            "shutil.copytree#4"
+          ],
+          "gold": [
+            "shutil.copyfileobj#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q16",
+          "ranked_ids": [
+            "pathlib.Path.samefile#0",
+            "pathlib.Path.is_mount#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.Path.samefile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q17",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "shutil.copystat#1"
+          ],
+          "gold": [
+            "pathlib.Path.absolute#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q18",
+          "ranked_ids": [
+            "pathlib.Path.rmdir#0",
+            "pathlib.Path.unlink#0",
+            "shutil.rmtree#0"
+          ],
+          "gold": [
+            "pathlib.Path.rmdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q19",
+          "ranked_ids": [
+            "pathlib.Path.iterdir#0",
+            "pathlib.Path.absolute#0",
+            "shutil.copymode#0"
+          ],
+          "gold": [
+            "pathlib.Path.iterdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q20",
+          "ranked_ids": [
+            "pathlib.PurePath.relative_to#0",
+            "pathlib.Path.readlink#0",
+            "pathlib.Path.expanduser#0"
+          ],
+          "gold": [
+            "pathlib.Path.expanduser#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q21",
+          "ranked_ids": [
+            "pathlib.PurePath.with_suffix#0",
+            "pathlib.PurePath.match#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.PurePath.with_suffix#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q22",
+          "ranked_ids": [
+            "tempfile.mkdtemp#0",
+            "tempfile.mkstemp#0",
+            "tempfile.mkstemp#2"
+          ],
+          "gold": [
+            "tempfile.mkstemp#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q23",
+          "ranked_ids": [
+            "tempfile.SpooledTemporaryFile#0",
+            "shutil.copyfileobj#0",
+            "shutil.move#0"
+          ],
+          "gold": [
+            "tempfile.SpooledTemporaryFile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q24",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.readlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.resolve#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        }
+      ],
+      "recall": 0.9166666666666666,
+      "rr": 0.8194444444444444,
+      "precision": 0.3055555555555555
+    },
+    "fixed/reranked": {
+      "rows": [
+        {
+          "id": "q01",
+          "ranked_ids": [
+            "zipfile.ZipFile.testzip#0",
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.close#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q02",
+          "ranked_ids": [
+            "zipfile.ZipFile.writestr#0",
+            "zipfile.ZipFile.write#0",
+            "zipfile.ZipFile.open#1"
+          ],
+          "gold": [
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q03",
+          "ranked_ids": [
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.infolist#0",
+            "zipfile.ZipFile.namelist#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.infolist#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q04",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "gold": [
+            "zipfile.is_zipfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q05",
+          "ranked_ids": [
+            "zipfile.ZipFile.setpassword#0",
+            "zipfile.ZipFile.extractall#0",
+            "zipfile.ZipFile.open#1"
+          ],
+          "gold": [
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q06",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.getmember#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getmember#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q07",
+          "ranked_ids": [
+            "tarfile.TarFile.next#0",
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmember#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.next#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q08",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.add#0",
+            "tarfile.TarFile.extractall#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getnames#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q09",
+          "ranked_ids": [
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.TarFile.extractall#1",
+            "tarfile.is_tarfile#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q10",
+          "ranked_ids": [
+            "tarfile.TarFile.list#0",
+            "tarfile.TarFile.extractall#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.list#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q11",
+          "ranked_ids": [
+            "shutil.disk_usage#0",
+            "shutil.make_archive#2",
+            "shutil.get_terminal_size#2"
+          ],
+          "gold": [
+            "shutil.disk_usage#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q12",
+          "ranked_ids": [
+            "shutil.move#2",
+            "shutil.move#1",
+            "shutil.move#0"
+          ],
+          "gold": [
+            "shutil.move#1"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q13",
+          "ranked_ids": [
+            "shutil.copytree#0",
+            "shutil.ignore_patterns#0",
+            "shutil.rmtree#0"
+          ],
+          "gold": [
+            "shutil.ignore_patterns#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q14",
+          "ranked_ids": [
+            "shutil.unpack_archive#0",
+            "shutil.unpack_archive#1",
+            "shutil.rmtree#0"
+          ],
+          "gold": [
+            "shutil.unpack_archive#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q15",
+          "ranked_ids": [
+            "shutil.copytree#4",
+            "shutil.copyfileobj#0",
+            "pathlib.Path.write_bytes#0"
+          ],
+          "gold": [
+            "shutil.copyfileobj#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q16",
+          "ranked_ids": [
+            "pathlib.Path.samefile#0",
+            "pathlib.Path.hardlink_to#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.Path.samefile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q17",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "shutil.copystat#0"
+          ],
+          "gold": [
+            "pathlib.Path.absolute#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q18",
+          "ranked_ids": [
+            "pathlib.Path.rmdir#0",
+            "pathlib.Path.unlink#0",
+            "shutil.rmtree#0"
+          ],
+          "gold": [
+            "pathlib.Path.rmdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q19",
+          "ranked_ids": [
+            "pathlib.Path.iterdir#0",
+            "pathlib.Path.unlink#0",
+            "pathlib.Path.symlink_to#0"
+          ],
+          "gold": [
+            "pathlib.Path.iterdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q20",
+          "ranked_ids": [
+            "pathlib.Path.expanduser#0",
+            "pathlib.Path.mkdir#0",
+            "pathlib.Path.rename#0"
+          ],
+          "gold": [
+            "pathlib.Path.expanduser#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q21",
+          "ranked_ids": [
+            "pathlib.PurePath.with_suffix#0",
+            "pathlib.PurePath.relative_to#0",
+            "pathlib.PurePath.match#0"
+          ],
+          "gold": [
+            "pathlib.PurePath.with_suffix#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q22",
+          "ranked_ids": [
+            "tempfile.mkstemp#0",
+            "tempfile.mkdtemp#0",
+            "tempfile.mkstemp#2"
+          ],
+          "gold": [
+            "tempfile.mkstemp#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q23",
+          "ranked_ids": [
+            "tempfile.SpooledTemporaryFile#0",
+            "tempfile.NamedTemporaryFile#3",
+            "tempfile.NamedTemporaryFile#2"
+          ],
+          "gold": [
+            "tempfile.SpooledTemporaryFile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q24",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.readlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.resolve#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        }
+      ],
+      "recall": 1.0,
+      "rr": 0.8680555555555556,
+      "precision": 0.3333333333333333
+    },
+    "section/bm25": {
+      "rows": [
+        {
+          "id": "q01",
+          "ranked_ids": [
+            "pathlib.Path.is_mount#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.mkdir#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q02",
+          "ranked_ids": [
+            "zipfile.ZipFile.writestr#0",
+            "pathlib.Path.read_text#0",
+            "pathlib.Path.write_text#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q03",
+          "ranked_ids": [
+            "shutil.copy2#0",
+            "zipfile.ZipFile.open#0",
+            "shutil.copystat#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.infolist#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q04",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "shutil.unpack_archive#0",
+            "zipfile.ZipFile.mkdir#0"
+          ],
+          "gold": [
+            "zipfile.is_zipfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q05",
+          "ranked_ids": [
+            "zipfile.ZipFile.setpassword#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q06",
+          "ranked_ids": [
+            "zipfile.ZipFile.open#1",
+            "tarfile.TarFile.getmember#0",
+            "shutil.unpack_archive#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getmember#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q07",
+          "ranked_ids": [
+            "tarfile.TarFile.next#0",
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.next#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q08",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.extractall#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getnames#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q09",
+          "ranked_ids": [
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.is_tarfile#0",
+            "shutil.make_archive#2"
+          ],
+          "gold": [
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q10",
+          "ranked_ids": [
+            "tarfile.TarFile.extractall#1",
+            "tarfile.TarFile.list#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.list#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q11",
+          "ranked_ids": [
+            "shutil.disk_usage#0",
+            "pathlib.Path.iterdir#0",
+            "shutil.chown#0"
+          ],
+          "gold": [
+            "shutil.disk_usage#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q12",
+          "ranked_ids": [
+            "shutil.move#2",
+            "shutil.move#0",
+            "shutil.move#1"
+          ],
+          "gold": [
+            "shutil.move#1"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q13",
+          "ranked_ids": [
+            "shutil.ignore_patterns#0",
+            "shutil.copytree#5",
+            "shutil.copytree#0"
+          ],
+          "gold": [
+            "shutil.ignore_patterns#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q14",
+          "ranked_ids": [
+            "shutil.unpack_archive#0",
+            "shutil.make_archive#1",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "shutil.unpack_archive#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q15",
+          "ranked_ids": [
+            "pathlib.Path.read_bytes#0",
+            "pathlib.Path.write_bytes#0",
+            "shutil.copyfileobj#0"
+          ],
+          "gold": [
+            "shutil.copyfileobj#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q16",
+          "ranked_ids": [
+            "pathlib.Path.samefile#0",
+            "tempfile.NamedTemporaryFile#1",
+            "pathlib.Path.is_mount#0"
+          ],
+          "gold": [
+            "pathlib.Path.samefile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q17",
+          "ranked_ids": [
+            "shutil.copymode#0",
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0"
+          ],
+          "gold": [
+            "pathlib.Path.absolute#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q18",
+          "ranked_ids": [
+            "pathlib.Path.rmdir#0",
+            "pathlib.Path.unlink#0",
+            "tarfile.TarFile.extractall#1"
+          ],
+          "gold": [
+            "pathlib.Path.rmdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q19",
+          "ranked_ids": [
+            "pathlib.Path.iterdir#0",
+            "shutil.copymode#0",
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "gold": [
+            "pathlib.Path.iterdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q20",
+          "ranked_ids": [
+            "pathlib.Path.readlink#0",
+            "pathlib.Path.mkdir#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.Path.expanduser#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q21",
+          "ranked_ids": [
+            "pathlib.PurePath.with_suffix#0",
+            "tempfile.mkstemp#0",
+            "pathlib.Path.rmdir#0"
+          ],
+          "gold": [
+            "pathlib.PurePath.with_suffix#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q22",
+          "ranked_ids": [
+            "tempfile.mkstemp#0",
+            "shutil.copymode#0",
+            "tempfile.mkdtemp#0"
+          ],
+          "gold": [
+            "tempfile.mkstemp#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q23",
+          "ranked_ids": [
+            "tempfile.SpooledTemporaryFile#0",
+            "shutil.disk_usage#0",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "tempfile.SpooledTemporaryFile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q24",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "shutil.copytree#1",
+            "pathlib.Path.absolute#0"
+          ],
+          "gold": [
+            "pathlib.Path.resolve#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        }
+      ],
+      "recall": 0.875,
+      "rr": 0.75,
+      "precision": 0.29166666666666663
+    },
+    "section/vector": {
+      "rows": [
+        {
+          "id": "q01",
+          "ranked_ids": [
+            "zipfile.ZipFile.testzip#0",
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.getinfo#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q02",
+          "ranked_ids": [
+            "zipfile.ZipFile.writestr#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.write#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q03",
+          "ranked_ids": [
+            "zipfile.ZipFile.infolist#0",
+            "zipfile.ZipFile.namelist#0",
+            "zipfile.ZipFile.getinfo#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.infolist#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q04",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.getinfo#0",
+            "zipfile.ZipFile.open#0"
+          ],
+          "gold": [
+            "zipfile.is_zipfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q05",
+          "ranked_ids": [
+            "zipfile.ZipFile.setpassword#0",
+            "zipfile.ZipFile.extractall#0",
+            "zipfile.ZipFile.open#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q06",
+          "ranked_ids": [
+            "tarfile.TarFile.getmember#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getmember#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q07",
+          "ranked_ids": [
+            "tarfile.TarFile.next#0",
+            "tarfile.TarFile.add#1",
+            "tarfile.TarFile.getmember#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.next#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q08",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.extractall#1"
+          ],
+          "gold": [
+            "tarfile.TarFile.getnames#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q09",
+          "ranked_ids": [
+            "tarfile.TarFile.extractall#1",
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.is_tarfile#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q10",
+          "ranked_ids": [
+            "tarfile.TarFile.list#0",
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.list#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q11",
+          "ranked_ids": [
+            "shutil.disk_usage#0",
+            "shutil.get_terminal_size#1",
+            "shutil.get_terminal_size#0"
+          ],
+          "gold": [
+            "shutil.disk_usage#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q12",
+          "ranked_ids": [
+            "shutil.move#0",
+            "shutil.move#1",
+            "shutil.move#2"
+          ],
+          "gold": [
+            "shutil.move#1"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q13",
+          "ranked_ids": [
+            "shutil.ignore_patterns#0",
+            "shutil.copytree#3",
+            "shutil.copytree#0"
+          ],
+          "gold": [
+            "shutil.ignore_patterns#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q14",
+          "ranked_ids": [
+            "shutil.unpack_archive#0",
+            "shutil.unpack_archive#1",
+            "shutil.get_unpack_formats#0"
+          ],
+          "gold": [
+            "shutil.unpack_archive#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q15",
+          "ranked_ids": [
+            "shutil.copyfileobj#0",
+            "shutil.copytree#4",
+            "pathlib.Path.write_bytes#0"
+          ],
+          "gold": [
+            "shutil.copyfileobj#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q16",
+          "ranked_ids": [
+            "pathlib.Path.samefile#0",
+            "pathlib.PurePath.match#0",
+            "pathlib.Path.absolute#0"
+          ],
+          "gold": [
+            "pathlib.Path.samefile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q17",
+          "ranked_ids": [
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.is_symlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.absolute#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q18",
+          "ranked_ids": [
+            "pathlib.Path.rmdir#0",
+            "shutil.rmtree#0",
+            "pathlib.Path.unlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.rmdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q19",
+          "ranked_ids": [
+            "pathlib.Path.iterdir#0",
+            "pathlib.Path.rename#0",
+            "pathlib.Path.absolute#0"
+          ],
+          "gold": [
+            "pathlib.Path.iterdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q20",
+          "ranked_ids": [
+            "pathlib.Path.expanduser#0",
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.rename#0"
+          ],
+          "gold": [
+            "pathlib.Path.expanduser#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q21",
+          "ranked_ids": [
+            "pathlib.PurePath.with_suffix#0",
+            "pathlib.PurePath.match#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.PurePath.with_suffix#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q22",
+          "ranked_ids": [
+            "tempfile.mkstemp#1",
+            "tempfile.mkstemp#0",
+            "tempfile.mkdtemp#0"
+          ],
+          "gold": [
+            "tempfile.mkstemp#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q23",
+          "ranked_ids": [
+            "tempfile.SpooledTemporaryFile#0",
+            "tempfile.NamedTemporaryFile#2",
+            "tempfile.TemporaryDirectory#0"
+          ],
+          "gold": [
+            "tempfile.SpooledTemporaryFile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q24",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.readlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.resolve#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        }
+      ],
+      "recall": 1.0,
+      "rr": 0.9375,
+      "precision": 0.3333333333333333
+    },
+    "section/hybrid": {
+      "rows": [
+        {
+          "id": "q01",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.testzip#0",
+            "zipfile.ZipFile.open#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q02",
+          "ranked_ids": [
+            "zipfile.ZipFile.writestr#0",
+            "zipfile.ZipFile.open#1",
+            "zipfile.ZipFile.getinfo#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q03",
+          "ranked_ids": [
+            "zipfile.ZipFile.open#0",
+            "shutil.get_archive_formats#0",
+            "tarfile.TarFile.getmembers#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.infolist#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q04",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.open#0",
+            "shutil.unpack_archive#0"
+          ],
+          "gold": [
+            "zipfile.is_zipfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q05",
+          "ranked_ids": [
+            "zipfile.ZipFile.setpassword#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q06",
+          "ranked_ids": [
+            "tarfile.TarFile.getmember#0",
+            "tarfile.is_tarfile#0",
+            "zipfile.ZipFile.open#1"
+          ],
+          "gold": [
+            "tarfile.TarFile.getmember#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q07",
+          "ranked_ids": [
+            "tarfile.TarFile.next#0",
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.next#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q08",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.extractall#1"
+          ],
+          "gold": [
+            "tarfile.TarFile.getnames#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q09",
+          "ranked_ids": [
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.is_tarfile#0",
+            "tarfile.TarFile.next#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q10",
+          "ranked_ids": [
+            "tarfile.TarFile.list#0",
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.extractall#1"
+          ],
+          "gold": [
+            "tarfile.TarFile.list#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q11",
+          "ranked_ids": [
+            "shutil.disk_usage#0",
+            "shutil.make_archive#2",
+            "shutil.get_terminal_size#1"
+          ],
+          "gold": [
+            "shutil.disk_usage#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q12",
+          "ranked_ids": [
+            "shutil.move#0",
+            "shutil.move#2",
+            "shutil.move#1"
+          ],
+          "gold": [
+            "shutil.move#1"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q13",
+          "ranked_ids": [
+            "shutil.ignore_patterns#0",
+            "shutil.copytree#5",
+            "shutil.copytree#0"
+          ],
+          "gold": [
+            "shutil.ignore_patterns#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q14",
+          "ranked_ids": [
+            "shutil.unpack_archive#0",
+            "shutil.make_archive#1",
+            "zipfile.ZipFile.extractall#0"
+          ],
+          "gold": [
+            "shutil.unpack_archive#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q15",
+          "ranked_ids": [
+            "shutil.copyfileobj#0",
+            "pathlib.Path.write_bytes#0",
+            "pathlib.Path.read_bytes#0"
+          ],
+          "gold": [
+            "shutil.copyfileobj#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q16",
+          "ranked_ids": [
+            "pathlib.Path.samefile#0",
+            "pathlib.Path.is_mount#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.Path.samefile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q17",
+          "ranked_ids": [
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.resolve#0",
+            "shutil.copymode#0"
+          ],
+          "gold": [
+            "pathlib.Path.absolute#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q18",
+          "ranked_ids": [
+            "pathlib.Path.rmdir#0",
+            "pathlib.Path.unlink#0",
+            "shutil.rmtree#0"
+          ],
+          "gold": [
+            "pathlib.Path.rmdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q19",
+          "ranked_ids": [
+            "pathlib.Path.iterdir#0",
+            "pathlib.Path.absolute#0",
+            "shutil.copymode#0"
+          ],
+          "gold": [
+            "pathlib.Path.iterdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q20",
+          "ranked_ids": [
+            "pathlib.PurePath.relative_to#0",
+            "pathlib.Path.readlink#0",
+            "pathlib.Path.expanduser#0"
+          ],
+          "gold": [
+            "pathlib.Path.expanduser#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q21",
+          "ranked_ids": [
+            "pathlib.PurePath.with_suffix#0",
+            "pathlib.PurePath.match#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.PurePath.with_suffix#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q22",
+          "ranked_ids": [
+            "tempfile.mkstemp#0",
+            "tempfile.mkdtemp#0",
+            "tempfile.mkstemp#1"
+          ],
+          "gold": [
+            "tempfile.mkstemp#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q23",
+          "ranked_ids": [
+            "tempfile.SpooledTemporaryFile#0",
+            "shutil.copyfileobj#0",
+            "shutil.disk_usage#0"
+          ],
+          "gold": [
+            "tempfile.SpooledTemporaryFile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q24",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.readlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.resolve#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        }
+      ],
+      "recall": 0.9583333333333334,
+      "rr": 0.8819444444444444,
+      "precision": 0.3194444444444444
+    },
+    "section/reranked": {
+      "rows": [
+        {
+          "id": "q01",
+          "ranked_ids": [
+            "zipfile.ZipFile.testzip#0",
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.close#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.testzip#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q02",
+          "ranked_ids": [
+            "zipfile.ZipFile.writestr#0",
+            "zipfile.ZipFile.write#0",
+            "zipfile.ZipFile.open#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q03",
+          "ranked_ids": [
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.infolist#0",
+            "zipfile.ZipFile.namelist#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.infolist#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q04",
+          "ranked_ids": [
+            "zipfile.is_zipfile#0",
+            "zipfile.ZipFile.open#0",
+            "zipfile.ZipFile.writestr#0"
+          ],
+          "gold": [
+            "zipfile.is_zipfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q05",
+          "ranked_ids": [
+            "zipfile.ZipFile.setpassword#0",
+            "zipfile.ZipFile.extractall#0",
+            "zipfile.ZipFile.open#0"
+          ],
+          "gold": [
+            "zipfile.ZipFile.setpassword#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q06",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmembers#0",
+            "tarfile.TarFile.extractall#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getmember#0"
+          ],
+          "recall": 0.0,
+          "rr": 0,
+          "precision": 0.0
+        },
+        {
+          "id": "q07",
+          "ranked_ids": [
+            "tarfile.TarFile.next#0",
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.getmember#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.next#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q08",
+          "ranked_ids": [
+            "tarfile.TarFile.getnames#0",
+            "tarfile.TarFile.add#0",
+            "tarfile.TarFile.extractall#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.getnames#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q09",
+          "ranked_ids": [
+            "tarfile.TarFile.extractfile#0",
+            "tarfile.TarFile.extractall#1",
+            "tarfile.is_tarfile#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.extractfile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q10",
+          "ranked_ids": [
+            "tarfile.TarFile.list#0",
+            "tarfile.TarFile.extractall#0",
+            "tarfile.TarFile.getnames#0"
+          ],
+          "gold": [
+            "tarfile.TarFile.list#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q11",
+          "ranked_ids": [
+            "shutil.disk_usage#0",
+            "shutil.make_archive#2",
+            "shutil.get_archive_formats#0"
+          ],
+          "gold": [
+            "shutil.disk_usage#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q12",
+          "ranked_ids": [
+            "shutil.move#1",
+            "shutil.move#0",
+            "shutil.move#2"
+          ],
+          "gold": [
+            "shutil.move#1"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q13",
+          "ranked_ids": [
+            "shutil.ignore_patterns#0",
+            "shutil.copytree#0",
+            "shutil.rmtree#0"
+          ],
+          "gold": [
+            "shutil.ignore_patterns#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q14",
+          "ranked_ids": [
+            "shutil.unpack_archive#0",
+            "shutil.unpack_archive#1",
+            "shutil.make_archive#1"
+          ],
+          "gold": [
+            "shutil.unpack_archive#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q15",
+          "ranked_ids": [
+            "shutil.copyfileobj#0",
+            "pathlib.Path.write_bytes#0",
+            "shutil.copystat#0"
+          ],
+          "gold": [
+            "shutil.copyfileobj#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q16",
+          "ranked_ids": [
+            "pathlib.Path.samefile#0",
+            "pathlib.Path.hardlink_to#0",
+            "pathlib.PurePath.relative_to#0"
+          ],
+          "gold": [
+            "pathlib.Path.samefile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q17",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "shutil.copystat#0"
+          ],
+          "gold": [
+            "pathlib.Path.absolute#0"
+          ],
+          "recall": 1.0,
+          "rr": 0.5,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q18",
+          "ranked_ids": [
+            "pathlib.Path.rmdir#0",
+            "pathlib.Path.unlink#0",
+            "shutil.rmtree#0"
+          ],
+          "gold": [
+            "pathlib.Path.rmdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q19",
+          "ranked_ids": [
+            "pathlib.Path.iterdir#0",
+            "pathlib.Path.unlink#0",
+            "pathlib.Path.symlink_to#0"
+          ],
+          "gold": [
+            "pathlib.Path.iterdir#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q20",
+          "ranked_ids": [
+            "pathlib.Path.expanduser#0",
+            "pathlib.Path.mkdir#0",
+            "pathlib.Path.rename#0"
+          ],
+          "gold": [
+            "pathlib.Path.expanduser#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q21",
+          "ranked_ids": [
+            "pathlib.PurePath.with_suffix#0",
+            "pathlib.PurePath.relative_to#0",
+            "pathlib.PurePath.match#0"
+          ],
+          "gold": [
+            "pathlib.PurePath.with_suffix#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q22",
+          "ranked_ids": [
+            "tempfile.mkstemp#0",
+            "tempfile.mkdtemp#0",
+            "tempfile.mkstemp#1"
+          ],
+          "gold": [
+            "tempfile.mkstemp#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q23",
+          "ranked_ids": [
+            "tempfile.SpooledTemporaryFile#0",
+            "tempfile.NamedTemporaryFile#2",
+            "tempfile.NamedTemporaryFile#0"
+          ],
+          "gold": [
+            "tempfile.SpooledTemporaryFile#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        },
+        {
+          "id": "q24",
+          "ranked_ids": [
+            "pathlib.Path.resolve#0",
+            "pathlib.Path.absolute#0",
+            "pathlib.Path.readlink#0"
+          ],
+          "gold": [
+            "pathlib.Path.resolve#0"
+          ],
+          "recall": 1.0,
+          "rr": 1.0,
+          "precision": 0.3333333333333333
+        }
+      ],
+      "recall": 0.9583333333333334,
+      "rr": 0.9166666666666666,
+      "precision": 0.3194444444444444
+    }
+  },
+  "answers": [
+    {
+      "id": "q01",
+      "question": "How can I check a ZIP for damaged entries, and what identifies a failure?",
+      "reference": "It checks each file's CRC and returns the offending filename on failure.",
+      "answer": "zipfile.ZipFile.testzip: Read all the files and check the CRC. Return None if all files could be read successfully, or the name of the offending file otherwise. [1]",
+      "citations": [
+        {
+          "heading": "zipfile.ZipFile.testzip",
+          "text": "Read all the files and check the CRC. Return None if all files could be read successfully, or the name of the offending file otherwise.",
+          "chunk": "zipfile.ZipFile.testzip#0",
+          "url": "https://docs.python.org/3.12/library/zipfile.html#zipfile.ZipFile.testzip"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "zipfile.ZipFile.testzip: Read all the files and check the CRC. Return None if all files could be read successfully, or the name of the offending file otherwise. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q02",
+      "question": "What does ZipFile.writestr do with Unicode text before archiving it?",
+      "reference": "It encodes a string as UTF-8.",
+      "answer": "zipfile.ZipFile.writestr: Write a file into the archive. The contents is 'data', which may be either a 'str' or a 'bytes' instance; if it is a 'str', it is encoded as UTF-8 first. 'zinfo_or_arcname' is either a ZipInfo instance or the name of the file in the archive. [1]",
+      "citations": [
+        {
+          "heading": "zipfile.ZipFile.writestr",
+          "text": "Write a file into the archive. The contents is 'data', which may be either a 'str' or a 'bytes' instance; if it is a 'str', it is encoded as UTF-8 first. 'zinfo_or_arcname' is either a ZipInfo instance or the name of the file in the archive.",
+          "chunk": "zipfile.ZipFile.writestr#0",
+          "url": "https://docs.python.org/3.12/library/zipfile.html#zipfile.ZipFile.writestr"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "zipfile.ZipFile.writestr: Write a file into the archive. The contents is 'data', which may be either a 'str' or a 'bytes' instance; if it is a 'str', it is encoded as UTF-8 first. 'zinfo_or_arcname' is either a ZipInfo instance or the name of the file in the archive. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q03",
+      "question": "Which ZIP method returns metadata objects for every archived entry?",
+      "reference": "ZipFile.infolist returns a list of ZipInfo instances.",
+      "answer": "zipfile.ZipFile.infolist: Return a list of class ZipInfo instances for files in the archive. [1]",
+      "citations": [
+        {
+          "heading": "zipfile.ZipFile.infolist",
+          "text": "Return a list of class ZipInfo instances for files in the archive.",
+          "chunk": "zipfile.ZipFile.infolist#0",
+          "url": "https://docs.python.org/3.12/library/zipfile.html#zipfile.ZipFile.infolist"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "zipfile.ZipFile.infolist: Return a list of class ZipInfo instances for files in the archive. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q04",
+      "question": "How does is_zipfile recognize a ZIP without trusting the filename extension?",
+      "reference": "It checks the magic number.",
+      "answer": "zipfile.is_zipfile: Quickly see if a file is a ZIP file by checking the magic number. The filename argument may be a file or file-like object too. [1]",
+      "citations": [
+        {
+          "heading": "zipfile.is_zipfile",
+          "text": "Quickly see if a file is a ZIP file by checking the magic number. The filename argument may be a file or file-like object too.",
+          "chunk": "zipfile.is_zipfile#0",
+          "url": "https://docs.python.org/3.12/library/zipfile.html#zipfile.is_zipfile"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "zipfile.is_zipfile: Quickly see if a file is a ZIP file by checking the magic number. The filename argument may be a file or file-like object too. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q05",
+      "question": "How do I assign a default password for encrypted members of a zip?",
+      "reference": "Use ZipFile.setpassword.",
+      "answer": "I don't know.",
+      "citations": [],
+      "faithful": 1,
+      "relevant": 0,
+      "before_verification": {
+        "answer": "zipfile.ZipFile.extractall: Extract all members from the archive to the current working directory. `path' specifies a different directory to extract to. `members' is optional and must be a subset of the list returned by namelist(). You can specify the password to decrypt all files using 'pwd'. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q06",
+      "question": "If a tar contains several entries with the same name, which does getmember use?",
+      "reference": "It treats the last occurrence as current.",
+      "answer": "tarfile.TarFile.getmembers: Return the members of the archive as a list of TarInfo objects. The list has the same order as the members in the archive. [1]",
+      "citations": [
+        {
+          "heading": "tarfile.TarFile.getmembers",
+          "text": "Return the members of the archive as a list of TarInfo objects. The list has the same order as the members in the archive.",
+          "chunk": "tarfile.TarFile.getmembers#0",
+          "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.getmembers"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "tarfile.TarFile.getmembers: Return the members of the archive as a list of TarInfo objects. The list has the same order as the members in the archive. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q07",
+      "question": "When TarFile.next runs out of archive entries, what does it return?",
+      "reference": "It returns None.",
+      "answer": "tarfile.TarFile.next: Return the next member of the archive as a TarInfo object, when TarFile is opened for reading. Return None if there is no more available. [1]",
+      "citations": [
+        {
+          "heading": "tarfile.TarFile.next",
+          "text": "Return the next member of the archive as a TarInfo object, when TarFile is opened for reading. Return None if there is no more available.",
+          "chunk": "tarfile.TarFile.next#0",
+          "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.next"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "tarfile.TarFile.next: Return the next member of the archive as a TarInfo object, when TarFile is opened for reading. Return None if there is no more available. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q08",
+      "question": "Do the names from TarFile.getnames have a specified order?",
+      "reference": "They follow the order of getmembers().",
+      "answer": "tarfile.TarFile.getnames: Return the members of the archive as a list of their names. It has the same order as the list returned by getmembers(). [1]",
+      "citations": [
+        {
+          "heading": "tarfile.TarFile.getnames",
+          "text": "Return the members of the archive as a list of their names. It has the same order as the list returned by getmembers().",
+          "chunk": "tarfile.TarFile.getnames#0",
+          "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.getnames"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "tarfile.TarFile.getnames: Return the members of the archive as a list of their names. It has the same order as the list returned by getmembers(). [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q09",
+      "question": "What does tar extractfile return for a regular file?",
+      "reference": "It returns an io.BufferedReader.",
+      "answer": "tarfile.TarFile.extractfile: Extract a member from the archive as a file object. `member' may be a filename or a TarInfo object. If `member' is a regular file or a link, an io.BufferedReader object is returned. For all other existing members, None is returned. If `member' does not appear in the archive, KeyError is raised. [1]",
+      "citations": [
+        {
+          "heading": "tarfile.TarFile.extractfile",
+          "text": "Extract a member from the archive as a file object. `member' may be a filename or a TarInfo object. If `member' is a regular file or a link, an io.BufferedReader object is returned. For all other existing members, None is returned. If `member' does not appear in the archive, KeyError is raised.",
+          "chunk": "tarfile.TarFile.extractfile#0",
+          "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.extractfile"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "tarfile.TarFile.extractfile: Extract a member from the archive as a file object. `member' may be a filename or a TarInfo object. If `member' is a regular file or a link, an io.BufferedReader object is returned. For all other existing members, None is returned. If `member' does not appear in the archive, KeyError is raised. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q10",
+      "question": "How do I print just member names with TarFile.list?",
+      "reference": "Pass verbose=False.",
+      "answer": "I don't know.",
+      "citations": [],
+      "faithful": 1,
+      "relevant": 0,
+      "before_verification": {
+        "answer": "tarfile.TarFile.list: Print a table of contents to sys.stdout. If `verbose' is False, only the names of the members are printed. If it is True, an `ls -l'-like output is produced. `members' is optional and must be a subset of the list returned by getmembers(). [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q11",
+      "question": "What are the units and fields of shutil.disk_usage?",
+      "reference": "The named tuple gives total, used and free bytes.",
+      "answer": "shutil.disk_usage: Return disk usage statistics about the given path. Returned values is a named tuple with attributes 'total', 'used' and 'free', which are the amount of total, used and free space, in bytes. [1]",
+      "citations": [
+        {
+          "heading": "shutil.disk_usage",
+          "text": "Return disk usage statistics about the given path. Returned values is a named tuple with attributes 'total', 'used' and 'free', which are the amount of total, used and free space, in bytes.",
+          "chunk": "shutil.disk_usage#0",
+          "url": "https://docs.python.org/3.12/library/shutil.html#shutil.disk_usage"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "shutil.disk_usage: Return disk usage statistics about the given path. Returned values is a named tuple with attributes 'total', 'used' and 'free', which are the amount of total, used and free space, in bytes. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q12",
+      "question": "When shutil.move crosses filesystems, what happens to the source?",
+      "reference": "It copies the source to the destination and removes the original.",
+      "answer": "I don't know.",
+      "citations": [],
+      "faithful": 1,
+      "relevant": 0,
+      "before_verification": {
+        "answer": "shutil.move: If the destination is on our current filesystem, then rename() is used. Otherwise, src is copied to the destination and then removed. Symlinks are recreated under the new name if os.rename() fails because of cross filesystem renames. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q13",
+      "question": "How can I exclude filename patterns when copying a directory tree?",
+      "reference": "Use shutil.ignore_patterns with copytree's ignore parameter.",
+      "answer": "shutil.ignore_patterns: Function that can be used as copytree() ignore parameter. Patterns is a sequence of glob-style patterns that are used to exclude files [1]",
+      "citations": [
+        {
+          "heading": "shutil.ignore_patterns",
+          "text": "Function that can be used as copytree() ignore parameter. Patterns is a sequence of glob-style patterns that are used to exclude files",
+          "chunk": "shutil.ignore_patterns#0",
+          "url": "https://docs.python.org/3.12/library/shutil.html#shutil.ignore_patterns"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "shutil.ignore_patterns: Function that can be used as copytree() ignore parameter. Patterns is a sequence of glob-style patterns that are used to exclude files [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q14",
+      "question": "Where are files unpacked when I omit extract_dir?",
+      "reference": "The current working directory is used.",
+      "answer": "I don't know.",
+      "citations": [],
+      "faithful": 1,
+      "relevant": 0,
+      "before_verification": {
+        "answer": "shutil.unpack_archive: Unpack an archive. `filename` is the name of the archive. `extract_dir` is the name of the target directory, where the archive is unpacked. If not provided, the current working directory is used. `format` is the archive format: one of \"zip\", \"tar\", \"gztar\", \"bztar\", or \"xztar\". Or any other registered format. If not provided, unpack_archive will use the filename extension and see if an unpacker was registered for that extension. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q15",
+      "question": "How do I copy bytes between two already open file-like objects?",
+      "reference": "Use shutil.copyfileobj.",
+      "answer": "I don't know.",
+      "citations": [],
+      "faithful": 1,
+      "relevant": 0,
+      "before_verification": {
+        "answer": "shutil.copyfileobj: copy data from file-like object fsrc to file-like object fdst [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q16",
+      "question": "How do I check whether two pathlib paths identify the same file?",
+      "reference": "Path.samefile compares whether both paths refer to the same file.",
+      "answer": "pathlib.Path.samefile: Return whether other_path is the same or not as this file (as returned by os.path.samefile()). [1]",
+      "citations": [
+        {
+          "heading": "pathlib.Path.samefile",
+          "text": "Return whether other_path is the same or not as this file (as returned by os.path.samefile()).",
+          "chunk": "pathlib.Path.samefile#0",
+          "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.samefile"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "pathlib.Path.samefile: Return whether other_path is the same or not as this file (as returned by os.path.samefile()). [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q17",
+      "question": "Does Path.absolute follow symlinks or normalize its result?",
+      "reference": "It does neither.",
+      "answer": "pathlib.Path.absolute: Return an absolute version of this path by prepending the current working directory. No normalization or symlink resolution is performed. Use resolve() to get the canonical path to a file. [1]",
+      "citations": [
+        {
+          "heading": "pathlib.Path.absolute",
+          "text": "Return an absolute version of this path by prepending the current working directory. No normalization or symlink resolution is performed. Use resolve() to get the canonical path to a file.",
+          "chunk": "pathlib.Path.absolute#0",
+          "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.absolute"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "pathlib.Path.absolute: Return an absolute version of this path by prepending the current working directory. No normalization or symlink resolution is performed. Use resolve() to get the canonical path to a file. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q18",
+      "question": "What must be true about a directory before Path.rmdir can remove it?",
+      "reference": "It must be empty.",
+      "answer": "pathlib.Path.rmdir: Remove this directory. The directory must be empty. [1]",
+      "citations": [
+        {
+          "heading": "pathlib.Path.rmdir",
+          "text": "Remove this directory. The directory must be empty.",
+          "chunk": "pathlib.Path.rmdir#0",
+          "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.rmdir"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "pathlib.Path.rmdir: Remove this directory. The directory must be empty. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q19",
+      "question": "What order does Path.iterdir use, and does it include dot entries?",
+      "reference": "Children are in arbitrary order; dot and dot-dot are omitted.",
+      "answer": "pathlib.Path.iterdir: Yield path objects of the directory contents. The children are yielded in arbitrary order, and the special entries '.' and '..' are not included. [1]",
+      "citations": [
+        {
+          "heading": "pathlib.Path.iterdir",
+          "text": "Yield path objects of the directory contents. The children are yielded in arbitrary order, and the special entries '.' and '..' are not included.",
+          "chunk": "pathlib.Path.iterdir#0",
+          "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.iterdir"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "pathlib.Path.iterdir: Yield path objects of the directory contents. The children are yielded in arbitrary order, and the special entries '.' and '..' are not included. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q20",
+      "question": "Which pathlib operation expands a home-directory tilde?",
+      "reference": "Path.expanduser expands ~ and ~user.",
+      "answer": "pathlib.Path.expanduser: Return a new path with expanded ~ and ~user constructs (as returned by os.path.expanduser) [1]",
+      "citations": [
+        {
+          "heading": "pathlib.Path.expanduser",
+          "text": "Return a new path with expanded ~ and ~user constructs (as returned by os.path.expanduser)",
+          "chunk": "pathlib.Path.expanduser#0",
+          "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.expanduser"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "pathlib.Path.expanduser: Return a new path with expanded ~ and ~user constructs (as returned by os.path.expanduser) [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q21",
+      "question": "What does passing an empty string to PurePath.with_suffix do?",
+      "reference": "It removes the suffix.",
+      "answer": "pathlib.PurePath.with_suffix: Return a new path with the file suffix changed. If the path has no suffix, add given suffix. If the given suffix is an empty string, remove the suffix from the path. [1]",
+      "citations": [
+        {
+          "heading": "pathlib.PurePath.with_suffix",
+          "text": "Return a new path with the file suffix changed. If the path has no suffix, add given suffix. If the given suffix is an empty string, remove the suffix from the path.",
+          "chunk": "pathlib.PurePath.with_suffix#0",
+          "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.PurePath.with_suffix"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "pathlib.PurePath.with_suffix: Return a new path with the file suffix changed. If the path has no suffix, add given suffix. If the given suffix is an empty string, remove the suffix from the path. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q22",
+      "question": "What pair does mkstemp return?",
+      "reference": "An open file descriptor and the filename.",
+      "answer": "tempfile.mkstemp: User-callable function to create and return a unique temporary file. The return value is a pair (fd, name) where fd is the file descriptor returned by os.open, and name is the filename. If 'suffix' is not None, the file name will end with that suffix, otherwise there will be no suffix. If 'prefix' is not None, the file name will begin with that prefix, otherwise a default prefix is used. [1]",
+      "citations": [
+        {
+          "heading": "tempfile.mkstemp",
+          "text": "User-callable function to create and return a unique temporary file. The return value is a pair (fd, name) where fd is the file descriptor returned by os.open, and name is the filename. If 'suffix' is not None, the file name will end with that suffix, otherwise there will be no suffix. If 'prefix' is not None, the file name will begin with that prefix, otherwise a default prefix is used.",
+          "chunk": "tempfile.mkstemp#0",
+          "url": "https://docs.python.org/3.12/library/tempfile.html#tempfile.mkstemp"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "tempfile.mkstemp: User-callable function to create and return a unique temporary file. The return value is a pair (fd, name) where fd is the file descriptor returned by os.open, and name is the filename. If 'suffix' is not None, the file name will end with that suffix, otherwise there will be no suffix. If 'prefix' is not None, the file name will begin with that prefix, otherwise a default prefix is used. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q23",
+      "question": "What triggers a SpooledTemporaryFile to switch from memory to disk?",
+      "reference": "Exceeding the size threshold or requesting a file descriptor.",
+      "answer": "tempfile.SpooledTemporaryFile: Temporary file wrapper, specialized to switch from BytesIO or StringIO to a real file when it exceeds a certain size or when a fileno is needed. [1]",
+      "citations": [
+        {
+          "heading": "tempfile.SpooledTemporaryFile",
+          "text": "Temporary file wrapper, specialized to switch from BytesIO or StringIO to a real file when it exceeds a certain size or when a fileno is needed.",
+          "chunk": "tempfile.SpooledTemporaryFile#0",
+          "url": "https://docs.python.org/3.12/library/tempfile.html#tempfile.SpooledTemporaryFile"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "tempfile.SpooledTemporaryFile: Temporary file wrapper, specialized to switch from BytesIO or StringIO to a real file when it exceeds a certain size or when a fileno is needed. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q24",
+      "question": "How can I make an absolute path while resolving symbolic links?",
+      "reference": "Use Path.resolve to normalize the path and resolve symlinks.",
+      "answer": "pathlib.Path.resolve: Make the path absolute, resolving all symlinks on the way and also normalizing it. [1]",
+      "citations": [
+        {
+          "heading": "pathlib.Path.resolve",
+          "text": "Make the path absolute, resolving all symlinks on the way and also normalizing it.",
+          "chunk": "pathlib.Path.resolve#0",
+          "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.resolve"
+        }
+      ],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "pathlib.Path.resolve: Make the path absolute, resolving all symlinks on the way and also normalizing it. [1]",
+        "faithful": 1,
+        "relevant": 1
+      }
+    },
+    {
+      "id": "q25",
+      "question": "What compression level gives optimal ZIP throughput on my laptop?",
+      "reference": "I don't know.",
+      "answer": "I don't know.",
+      "citations": [],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "zipfile.ZipFile.open: When writing, if the file size is not known in advance but may exceed 2 GiB, pass force_zip64 to use the ZIP64 format, which can handle large files. If the size is known in advance, it is best to pass a ZipInfo instance for name, with zinfo.file_size set. [1]",
+        "faithful": 0,
+        "relevant": 0
+      }
+    },
+    {
+      "id": "q26",
+      "question": "How many gigabytes are free on my disk right now?",
+      "reference": "I don't know.",
+      "answer": "I don't know.",
+      "citations": [],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "shutil.disk_usage: Return disk usage statistics about the given path. Returned values is a named tuple with attributes 'total', 'used' and 'free', which are the amount of total, used and free space, in bytes. [1]",
+        "faithful": 0,
+        "relevant": 0
+      }
+    },
+    {
+      "id": "q27",
+      "question": "Which Python release will change the default tar format next?",
+      "reference": "I don't know.",
+      "answer": "I don't know.",
+      "citations": [],
+      "faithful": 1,
+      "relevant": 1,
+      "before_verification": {
+        "answer": "tarfile.TarFile.add: is a function that expects a TarInfo object argument and returns the changed TarInfo object, if it returns None the TarInfo object will be excluded from the archive. [1]",
+        "faithful": 0,
+        "relevant": 0
+      }
+    }
+  ],
+  "generator": "qwen2.5-1.5b-instruct",
+  "judge": "qwen2.5-1.5b-instruct"
+}
