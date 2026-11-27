@@ -1,0 +1,379 @@
+[
+  {
+    "id": "q01",
+    "question": "How can I check a ZIP for damaged entries, and what identifies a failure?",
+    "reference": "It checks each file's CRC and returns the offending filename on failure.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q02",
+    "question": "What does ZipFile.writestr do with Unicode text before archiving it?",
+    "reference": "It encodes a string as UTF-8.",
+    "answer": "zipfile.ZipFile.writestr: Write a file into the archive. [1] zipfile.ZipFile.writestr: The contents is 'data', which may be either a 'str' or a 'bytes' instance; if it is a 'str', it is encoded as UTF-8 first. 'zinfo_or_arcname' is either a ZipInfo instance or the name of the file in the archive. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "zipfile.ZipFile.writestr",
+        "text": "Write a file into the archive.",
+        "chunk": "zipfile.ZipFile.writestr#0",
+        "url": "https://docs.python.org/3.12/library/zipfile.html#zipfile.ZipFile.writestr"
+      },
+      {
+        "number": 2,
+        "heading": "zipfile.ZipFile.writestr",
+        "text": "The contents is 'data', which may be either a 'str' or a 'bytes' instance; if it is a 'str', it is encoded as UTF-8 first. 'zinfo_or_arcname' is either a ZipInfo instance or the name of the file in the archive.",
+        "chunk": "zipfile.ZipFile.writestr#0",
+        "url": "https://docs.python.org/3.12/library/zipfile.html#zipfile.ZipFile.writestr"
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "Which ZIP method returns metadata objects for every archived entry?",
+    "reference": "ZipFile.infolist returns a list of ZipInfo instances.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q04",
+    "question": "How does is_zipfile recognize a ZIP without trusting the filename extension?",
+    "reference": "It checks the magic number.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q05",
+    "question": "How do I assign a default password for encrypted members of a zip?",
+    "reference": "Use ZipFile.setpassword.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q06",
+    "question": "If a tar contains several entries with the same name, which does getmember use?",
+    "reference": "It treats the last occurrence as current.",
+    "answer": "tarfile.TarFile.getnames: Return the members of the archive as a list of their names. [1] tarfile.TarFile.getnames: It has the same order as the list returned by getmembers(). [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "tarfile.TarFile.getnames",
+        "text": "Return the members of the archive as a list of their names.",
+        "chunk": "tarfile.TarFile.getnames#0",
+        "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.getnames"
+      },
+      {
+        "number": 2,
+        "heading": "tarfile.TarFile.getnames",
+        "text": "It has the same order as the list returned by getmembers().",
+        "chunk": "tarfile.TarFile.getnames#0",
+        "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.getnames"
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "When TarFile.next runs out of archive entries, what does it return?",
+    "reference": "It returns None.",
+    "answer": "tarfile.TarFile.next: Return the next member of the archive as a TarInfo object, when TarFile is opened for reading. [1] tarfile.TarFile.next: Return None if there is no more available. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "tarfile.TarFile.next",
+        "text": "Return the next member of the archive as a TarInfo object, when TarFile is opened for reading.",
+        "chunk": "tarfile.TarFile.next#0",
+        "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.next"
+      },
+      {
+        "number": 2,
+        "heading": "tarfile.TarFile.next",
+        "text": "Return None if there is no more available.",
+        "chunk": "tarfile.TarFile.next#0",
+        "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.next"
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Do the names from TarFile.getnames have a specified order?",
+    "reference": "They follow the order of getmembers().",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q09",
+    "question": "What does tar extractfile return for a regular file?",
+    "reference": "It returns an io.BufferedReader.",
+    "answer": "tarfile.TarFile.extractfile: Extract a member from the archive as a file object. [1] tarfile.TarFile.extractfile: `member' may be a filename or a TarInfo object. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "tarfile.TarFile.extractfile",
+        "text": "Extract a member from the archive as a file object.",
+        "chunk": "tarfile.TarFile.extractfile#0",
+        "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.extractfile"
+      },
+      {
+        "number": 2,
+        "heading": "tarfile.TarFile.extractfile",
+        "text": "`member' may be a filename or a TarInfo object.",
+        "chunk": "tarfile.TarFile.extractfile#0",
+        "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.extractfile"
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "How do I print just member names with TarFile.list?",
+    "reference": "Pass verbose=False.",
+    "answer": "tarfile.TarFile.list: Print a table of contents to sys.stdout. [1] tarfile.TarFile.list: If `verbose' is False, only the names of the members are printed. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "tarfile.TarFile.list",
+        "text": "Print a table of contents to sys.stdout.",
+        "chunk": "tarfile.TarFile.list#0",
+        "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.list"
+      },
+      {
+        "number": 2,
+        "heading": "tarfile.TarFile.list",
+        "text": "If `verbose' is False, only the names of the members are printed.",
+        "chunk": "tarfile.TarFile.list#0",
+        "url": "https://docs.python.org/3.12/library/tarfile.html#tarfile.TarFile.list"
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "What are the units and fields of shutil.disk_usage?",
+    "reference": "The named tuple gives total, used and free bytes.",
+    "answer": "shutil.disk_usage: Return disk usage statistics about the given path. [1] shutil.disk_usage: Returned values is a named tuple with attributes 'total', 'used' and 'free', which are the amount of total, used and free space, in bytes. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "shutil.disk_usage",
+        "text": "Return disk usage statistics about the given path.",
+        "chunk": "shutil.disk_usage#0",
+        "url": "https://docs.python.org/3.12/library/shutil.html#shutil.disk_usage"
+      },
+      {
+        "number": 2,
+        "heading": "shutil.disk_usage",
+        "text": "Returned values is a named tuple with attributes 'total', 'used' and 'free', which are the amount of total, used and free space, in bytes.",
+        "chunk": "shutil.disk_usage#0",
+        "url": "https://docs.python.org/3.12/library/shutil.html#shutil.disk_usage"
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "When shutil.move crosses filesystems, what happens to the source?",
+    "reference": "It copies the source to the destination and removes the original.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q13",
+    "question": "How can I exclude filename patterns when copying a directory tree?",
+    "reference": "Use shutil.ignore_patterns with copytree's ignore parameter.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q14",
+    "question": "Where are files unpacked when I omit extract_dir?",
+    "reference": "The current working directory is used.",
+    "answer": "shutil.make_archive: 'root_dir' is a directory that will be the root directory of the archive; ie. we typically chdir into 'root_dir' before creating the archive. 'base_dir' is the directory where we start archiving from; ie. 'base_dir' will be the common prefix of all files and directories in the archive. 'root_dir' and 'base_dir' both default to the current directory. [1] shutil.unpack_archive: If `filter` is given, it is passed to the underlying extraction function. [2]",
+    "citations": [
+      {
+        "number": 10,
+        "heading": "shutil.make_archive",
+        "text": "'root_dir' is a directory that will be the root directory of the archive; ie. we typically chdir into 'root_dir' before creating the archive. 'base_dir' is the directory where we start archiving from; ie. 'base_dir' will be the common prefix of all files and directories in the archive. 'root_dir' and 'base_dir' both default to the current directory.",
+        "chunk": "shutil.make_archive#1",
+        "url": "https://docs.python.org/3.12/library/shutil.html#shutil.make_archive"
+      },
+      {
+        "number": 9,
+        "heading": "shutil.unpack_archive",
+        "text": "If `filter` is given, it is passed to the underlying extraction function.",
+        "chunk": "shutil.unpack_archive#1",
+        "url": "https://docs.python.org/3.12/library/shutil.html#shutil.unpack_archive"
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "How do I copy bytes between two already open file-like objects?",
+    "reference": "Use shutil.copyfileobj.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q16",
+    "question": "How do I check whether two pathlib paths identify the same file?",
+    "reference": "Path.samefile compares whether both paths refer to the same file.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q17",
+    "question": "Does Path.absolute follow symlinks or normalize its result?",
+    "reference": "It does neither.",
+    "answer": "pathlib.Path.resolve: Make the path absolute, resolving all symlinks on the way and also normalizing it. [1] pathlib.Path.absolute: Return an absolute version of this path by prepending the current working directory. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "pathlib.Path.resolve",
+        "text": "Make the path absolute, resolving all symlinks on the way and also normalizing it.",
+        "chunk": "pathlib.Path.resolve#0",
+        "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.resolve"
+      },
+      {
+        "number": 2,
+        "heading": "pathlib.Path.absolute",
+        "text": "Return an absolute version of this path by prepending the current working directory.",
+        "chunk": "pathlib.Path.absolute#0",
+        "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.absolute"
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What must be true about a directory before Path.rmdir can remove it?",
+    "reference": "It must be empty.",
+    "answer": "pathlib.Path.rmdir: The directory must be empty. [1] pathlib.Path.unlink: Remove this file or link. [2]",
+    "citations": [
+      {
+        "number": 2,
+        "heading": "pathlib.Path.rmdir",
+        "text": "The directory must be empty.",
+        "chunk": "pathlib.Path.rmdir#0",
+        "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.rmdir"
+      },
+      {
+        "number": 3,
+        "heading": "pathlib.Path.unlink",
+        "text": "Remove this file or link.",
+        "chunk": "pathlib.Path.unlink#0",
+        "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.unlink"
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "What order does Path.iterdir use, and does it include dot entries?",
+    "reference": "Children are in arbitrary order; dot and dot-dot are omitted.",
+    "answer": "pathlib.Path.iterdir: Yield path objects of the directory contents. [1] pathlib.Path.iterdir: The children are yielded in arbitrary order, and the special entries '.' and '..' are not included. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "pathlib.Path.iterdir",
+        "text": "Yield path objects of the directory contents.",
+        "chunk": "pathlib.Path.iterdir#0",
+        "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.iterdir"
+      },
+      {
+        "number": 2,
+        "heading": "pathlib.Path.iterdir",
+        "text": "The children are yielded in arbitrary order, and the special entries '.' and '..' are not included.",
+        "chunk": "pathlib.Path.iterdir#0",
+        "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.iterdir"
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "Which pathlib operation expands a home-directory tilde?",
+    "reference": "Path.expanduser expands ~ and ~user.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q21",
+    "question": "What does passing an empty string to PurePath.with_suffix do?",
+    "reference": "It removes the suffix.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q22",
+    "question": "What pair does mkstemp return?",
+    "reference": "An open file descriptor and the filename.",
+    "answer": "tempfile.mkstemp: Else (the default) the file is opened in binary mode. [1]",
+    "citations": [
+      {
+        "number": 12,
+        "heading": "tempfile.mkstemp",
+        "text": "Else (the default) the file is opened in binary mode.",
+        "chunk": "tempfile.mkstemp#1",
+        "url": "https://docs.python.org/3.12/library/tempfile.html#tempfile.mkstemp"
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "question": "What triggers a SpooledTemporaryFile to switch from memory to disk?",
+    "reference": "Exceeding the size threshold or requesting a file descriptor.",
+    "answer": "tempfile.SpooledTemporaryFile: Temporary file wrapper, specialized to switch from BytesIO or StringIO to a real file when it exceeds a certain size or when a fileno is needed. [1] tempfile.NamedTemporaryFile: Returns an object with a file-like interface; the name of the file is accessible as its 'name' attribute. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "tempfile.SpooledTemporaryFile",
+        "text": "Temporary file wrapper, specialized to switch from BytesIO or StringIO to a real file when it exceeds a certain size or when a fileno is needed.",
+        "chunk": "tempfile.SpooledTemporaryFile#0",
+        "url": "https://docs.python.org/3.12/library/tempfile.html#tempfile.SpooledTemporaryFile"
+      },
+      {
+        "number": 2,
+        "heading": "tempfile.NamedTemporaryFile",
+        "text": "Returns an object with a file-like interface; the name of the file is accessible as its 'name' attribute.",
+        "chunk": "tempfile.NamedTemporaryFile#2",
+        "url": "https://docs.python.org/3.12/library/tempfile.html#tempfile.NamedTemporaryFile"
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "question": "How can I make an absolute path while resolving symbolic links?",
+    "reference": "Use Path.resolve to normalize the path and resolve symlinks.",
+    "answer": "pathlib.Path.resolve: Make the path absolute, resolving all symlinks on the way and also normalizing it. [1] pathlib.Path.absolute: Return an absolute version of this path by prepending the current working directory. [2]",
+    "citations": [
+      {
+        "number": 1,
+        "heading": "pathlib.Path.resolve",
+        "text": "Make the path absolute, resolving all symlinks on the way and also normalizing it.",
+        "chunk": "pathlib.Path.resolve#0",
+        "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.resolve"
+      },
+      {
+        "number": 2,
+        "heading": "pathlib.Path.absolute",
+        "text": "Return an absolute version of this path by prepending the current working directory.",
+        "chunk": "pathlib.Path.absolute#0",
+        "url": "https://docs.python.org/3.12/library/pathlib.html#pathlib.Path.absolute"
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "question": "What compression level gives optimal ZIP throughput on my laptop?",
+    "reference": "I don't know.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q26",
+    "question": "How many gigabytes are free on my disk right now?",
+    "reference": "I don't know.",
+    "answer": "I don't know.",
+    "citations": []
+  },
+  {
+    "id": "q27",
+    "question": "Which Python release will change the default tar format next?",
+    "reference": "I don't know.",
+    "answer": "I don't know.",
+    "citations": []
+  }
+]

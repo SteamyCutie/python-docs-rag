@@ -17,7 +17,7 @@ python app.py search "How does a ZIP integrity check report the damaged file?"
 
 First use downloads the embedding and reranking models to `.cache/models/`. To run with a populated cache and no network model downloads, set `HF_HUB_OFFLINE=1`. No API key is required to index, search or compare retrievers.
 
-For cited answers, set `OPENAI_API_KEY` and optionally `OPENAI_MODEL` in your shell. Alternatively, point `OPENAI_BASE_URL` at a local OpenAI-compatible chat server that supports JSON object responses, and set `OPENAI_MODEL` to its served name. The example environment file documents these variables. Only the retrieved passages and question are sent to the generator.
+For cited answers, set `OPENAI_API_KEY` and optionally `OPENAI_MODEL` in your shell. Alternatively, point `OPENAI_BASE_URL` at a local OpenAI-compatible chat server that supports JSON responses (the evaluation judge also uses JSON Schema), and set `OPENAI_MODEL` to its served name. The example environment file documents these variables. Only the retrieved passages and question are sent to the generator.
 
 ```sh
 python app.py ask "What does ZipFile.testzip return if a file is damaged?"
@@ -41,7 +41,7 @@ flowchart LR
   B --> F[Reciprocal rank fusion]
   V --> F
   F --> X[MS MARCO cross-encoder]
-  X --> L[LLM selects supporting sentences]
+  X --> L[LLM selects a supporting passage]
   L --> G[Validate evidence IDs]
   G --> A[Cited answer or abstention]
 ```
@@ -50,7 +50,7 @@ flowchart LR
 
 **Retrieval.** BM25 handles exact identifiers. The 384-dimensional MiniLM encoder supports cosine nearest-neighbor lookup in sqlite-vec. Hybrid search merges up to 12 results per retriever by reciprocal rank fusion (constant 60). The cross-encoder jointly scores the question and each fused candidate before returning the top three. Titles are included in both embedding and lexical representations.
 
-**Generation.** The model chooses up to two source sentences. The renderer copies the text and attaches the chunk ID and source URL from the retrieved record. Empty, malformed or out-of-range selections yield “I don't know.” This constraint makes citations inspectable. A genuine quote can still answer the wrong question, so answer relevance and false answers to unanswerable questions are measured separately.
+**Generation.** The model chooses one supporting passage or abstains. The renderer copies the text and attaches the chunk ID and source URL from that retrieved record. Empty, malformed or out-of-range selections yield “I don't know.” This constraint makes citations inspectable. A genuine quote can still answer the wrong question, so answer relevance and false answers to unanswerable questions are measured separately.
 
 ## Reproducing the benchmark
 

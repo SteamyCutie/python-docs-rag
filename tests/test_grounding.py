@@ -12,13 +12,13 @@ class GroundingTests(unittest.TestCase):
                     "text": "Read all the files and check the CRC. Return None on success.", "url": "docs"}
 
     def test_citations_are_copied_from_retrieved_evidence(self):
-        out = generate("How?", [self.hit], lambda *_: {"sentences": [2]})
+        out = generate("How?", [self.hit], lambda *_: {"passage": 1})
         self.assertEqual(out["citations"][0]["chunk"], self.hit["id"])
-        self.assertEqual(out["citations"][0]["text"], "Return None on success.")
+        self.assertEqual(out["citations"][0]["text"], self.hit["text"])
 
     def test_invalid_model_references_abstain(self):
-        for ids in ([0], [100], [True], ["1"], [], [1, 1, 1]):
-            self.assertEqual(generate("How?", [self.hit], lambda *_: {"sentences": ids})["answer"], UNKNOWN)
+        for value in (0, 100, True, "1", None, [1]):
+            self.assertEqual(generate("How?", [self.hit], lambda *_: {"passage": value})["answer"], UNKNOWN)
 
     def test_chunkers_cover_gold_evidence(self):
         cases = [json.loads(line) for line in GOLD.read_text().splitlines()]
